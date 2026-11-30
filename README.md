@@ -101,3 +101,7 @@ uv run ruff check    # lint
 Built with the community [`audible`](https://pypi.org/project/audible/)
 library, [Typer](https://typer.tiangolo.com/), and
 [Rich](https://rich.readthedocs.io/).
+
+## License
+
+[MIT](LICENSE).
